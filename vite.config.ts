@@ -25,7 +25,7 @@ export default defineConfig(() => {
           background_color: '#0B0D13',
           display: 'standalone',
           start_url: 'repoBase',
-          scope: 'repobase',
+          scope: 'repoBase',
           orientation: 'portrait-primary',
           icons: [
             {
@@ -35,7 +35,7 @@ export default defineConfig(() => {
               purpose: 'any',
             },
             {
-              src: '${repobase}pwa-512x512.png',
+              src: '${repoBase}pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
