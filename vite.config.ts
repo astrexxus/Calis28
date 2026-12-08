@@ -9,7 +9,7 @@ const repoBase = '/Calis28/'
 
 export default defineConfig(() => {
   return {
-    base: 'repoBase',
+    base: repoBase,
     plugins: [
       react(),
       tailwindcss(),
@@ -17,15 +17,15 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: 'repoBase',
+          id: repoBase,
           name: 'Calis28 — Calisthenics Workout Challenge',
           short_name: 'Calis28',
           description: 'A 28-day beginner calisthenics workout challenge with guided 15-minute daily bodyweight sessions.',
           theme_color: '#0B0D13',
           background_color: '#0B0D13',
           display: 'standalone',
-          start_url: 'repoBase',
-          scope: 'repoBase',
+          start_url: repoBase,
+          scope: repoBase,
           orientation: 'portrait-primary',
           icons: [
             {
@@ -41,7 +41,7 @@ export default defineConfig(() => {
               purpose: 'any',
             },
             {
-              src: '${repobase}pwa-maskable-512x512.png',
+              src: '${repoBase}pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
