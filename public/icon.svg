@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#141517"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" stroke="#2D3036" stroke-width="4"/>
+  <!-- Stylized athletic figure / push-up & chevron mark -->
+  <circle cx="256" cy="144" r="34" fill="#F4C430"/>
+  <path d="M132 346L256 206L380 346" stroke="#F5F5F2" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 358H324" stroke="#F4C430" stroke-width="24" stroke-linecap="round"/>
+</svg>

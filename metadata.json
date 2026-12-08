@@ -1,0 +1,6 @@
+{
+  "name": "Calis28",
+  "description": "A 28-day beginner calisthenics workout challenge PWA with guided 15-minute daily bodyweight routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
