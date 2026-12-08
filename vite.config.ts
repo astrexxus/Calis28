@@ -5,8 +5,11 @@ import path from 'path';
 import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
+const repoBase = '/calis28/'
+
 export default defineConfig(() => {
   return {
+    base: repoBase,
     plugins: [
       react(),
       tailwindcss(),
@@ -14,31 +17,31 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+          id: 'repobase',
           name: 'Calis28 — Calisthenics Workout Challenge',
           short_name: 'Calis28',
           description: 'A 28-day beginner calisthenics workout challenge with guided 15-minute daily bodyweight sessions.',
           theme_color: '#0B0D13',
           background_color: '#0B0D13',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: 'repoBase',
+          scope: 'repobase',
           orientation: 'portrait-primary',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '${repoBase}pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '${repobase}pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '${repobase}pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
