@@ -17,7 +17,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: 'repobase',
+          id: repobase,
           name: 'Calis28 — Calisthenics Workout Challenge',
           short_name: 'Calis28',
           description: 'A 28-day beginner calisthenics workout challenge with guided 15-minute daily bodyweight sessions.',
@@ -117,8 +117,3 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
-
-      `VITE_CONFIG_NATIVE_IGNORE_WARNING=true`
-    },
-  };
-});
