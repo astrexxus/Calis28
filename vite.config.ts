@@ -5,7 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
-const repoBase = '/calis28/'
+const repoBase = '/Calis28/'
 
 export default defineConfig(() => {
   return {
